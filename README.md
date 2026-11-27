@@ -35,3 +35,4 @@ student, learning data analysis, data science and ml engineering. mostly python 
 ## my stuff
 
 - [learning-projects](https://github.com/xf1n3/learning-projects) - scripts I wrote while learning something
+- [multitool-userbot](https://github.com/xf1n3/multitool-userbot) - my personal userbot for telegram
