@@ -1,17 +1,34 @@
+<p align="center">
+  <img src="banner.png" alt="xfinw the coder" width="100%">
+</p>
+
 ## about
-16-year-old dev
 
-<!--
-**xf1n3/xf1n3** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+student, learning data analysis, data science and ml engineering. mostly python for now. i use arch btw(xd). web stuff (html, css, js) is a side thing for me, not the main path.
 
-Here are some ideas to get you started:
+[site](https://xfinww.online) · [mail](mailto:xfinw1@gmail.com)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## what i use
+
+<p>
+  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,sklearn,git,arch,vscode,html,css,js" alt="stack">
+</p>
+
+- **python:** numpy, pandas, scikit-learn, requests, beautifulsoup
+- **web:** html, css, js
+- **tools:** git, linux, vscode (sometimes zed)
+
+---
+
+## right now
+
+- learning data analysis, data science and ml
+- want to do huge project
+
+---
+
+## my stuff
+
+- [learning-projects](https://github.com/xf1n3/learning-projects) - scripts I wrote while learning something
