@@ -19,7 +19,7 @@ student, learning data analysis, data science and ml engineering. mostly python 
   <img src="https://skillicons.dev/icons?i=sklearn,git,arch,vscode,html,css,js" height="48">
 </p>
 
-- **python:** numpy, pandas, scikit-learn, requests, beautifulsoup
+- **python:** numpy, pandas, scikit-learn, beautifulsoup4
 - **web:** html, css, js
 - **tools:** git, linux, vscode (sometimes zed)
 
