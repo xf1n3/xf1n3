@@ -13,7 +13,10 @@ student, learning data analysis, data science and ml engineering. mostly python 
 ## what i use
 
 <p>
-  <img src="https://skillicons.dev/icons?i=py,numpy,pandas,sklearn,git,arch,vscode,html,css,js" alt="stack">
+  <img src="https://skillicons.dev/icons?i=py" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/numpy/numpy-original.svg" height="48">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" height="48">
+  <img src="https://skillicons.dev/icons?i=sklearn,git,arch,vscode,html,css,js" height="48">
 </p>
 
 - **python:** numpy, pandas, scikit-learn, requests, beautifulsoup
