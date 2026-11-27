@@ -6,7 +6,7 @@
 
 student, learning data analysis, data science and ml engineering. mostly python for now. i use arch btw(xd). web stuff (html, css, js) is a side thing for me, not the main path.
 
-[site](https://xfinww.online) · [mail](mailto:xfinw1@gmail.com)
+[site](https://xfinw.tech) · [mail](mailto:xfinw1@gmail.com)
 
 ---
 
