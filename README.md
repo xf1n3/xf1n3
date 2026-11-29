@@ -4,7 +4,7 @@
 
 ## about
 
-student, learning data analysis, data science and ml engineering. mostly python for now. i use arch btw(xd). web stuff (html, css, js) is a side thing for me, not the main path.
+student, learning data analysis, data science and ml engineering. mostly python for now. i use arch btw(xd). web stuff(html, css, js) is a side thing for me, not the main path.
 
 [site](https://xfinw.tech) · [mail](mailto:xfinw1@gmail.com)
 
@@ -34,5 +34,5 @@ student, learning data analysis, data science and ml engineering. mostly python 
 
 ## my stuff
 
-- [learning-projects](https://github.com/xf1n3/learning-projects) - scripts I wrote while learning something
+- [learning-projects](https://github.com/xf1n3/learning-projects) - scripts i wrote while learning something
 - [multitool-userbot](https://github.com/xf1n3/multitool-userbot) - my personal userbot for telegram
