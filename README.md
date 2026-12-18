@@ -36,3 +36,5 @@ student, learning data analysis, data science and ml engineering. mostly python 
 
 - [learning-projects](https://github.com/xf1n3/learning-projects) - scripts i wrote while learning something
 - [multitool-userbot](https://github.com/xf1n3/multitool-userbot) - my personal userbot for telegram
+- [dota2-minify-linux](https://github.com/xf1n3/multitool-userbot) - minify for linux
+- 
